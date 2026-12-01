@@ -1,0 +1,6 @@
+{
+  "name": "Aranya Senasanaya",
+  "description": "A serene Sri Lankan forest monastery meditation sanctuary with animated day and night watercolor scenes, bilingual Sinhala and English support, and tranquil Dhamma discourse audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
